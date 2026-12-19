@@ -1,0 +1,71 @@
+Registrations 51 unique 50 API 45 methods {'GET': 25, 'PUT': 1, 'PATCH': 4, 'POST': 18, 'DELETE': 2}
+Components 18
+GET / server\index.js
+GET /messages server\index.js
+GET /stored-messages server\index.js
+PUT /api/auth/profile server\authRoutes.js
+GET /api/auth/status server\authRoutes.js
+PATCH /api/auth/gmail/disconnect server\authRoutes.js
+POST /api/auth/:platform/disconnect server\authRoutes.js
+POST /api/auth/logout server\authRoutes.js
+POST /api/auth/whatsapp/connect server\authRoutes.js server\whatsappRoutes.js
+GET /auth/google server\authRoutes.js
+GET /auth/google/callback server\authRoutes.js
+GET /api/messages/matched-stream server\messagesRoutes.js
+GET /api/messages/important server\messagesRoutes.js
+GET /api/messages/inbox server\messagesRoutes.js
+GET /api/whatsapp/chats server\messagesRoutes.js
+GET /api/inbox server\messagesRoutes.js
+GET /api/messages/archive server\messagesRoutes.js
+PATCH /api/messages/:id/archive server\messagesRoutes.js
+PATCH /api/messages/:id/restore server\messagesRoutes.js
+POST /api/gmail/fetch server\messagesRoutes.js
+GET /api/messages/:id/summarize server\messagesRoutes.js
+POST /api/messages/recheck server\messagesRoutes.js
+POST /api/messages/backfill-spam server\messagesRoutes.js
+GET /api/signals server\signalsRoutes.js
+POST /api/signals server\signalsRoutes.js
+POST /api/signals/quick-alert server\signalsRoutes.js
+DELETE /api/signals/quick-alert server\signalsRoutes.js
+DELETE /api/signals/:id server\signalsRoutes.js
+PATCH /api/signals/:id server\signalsRoutes.js
+GET /api/sender-memory/:senderKey server\signalsRoutes.js
+GET /api/signals/messages server\signalsRoutes.js
+GET /api/system/groq-budget server\systemRoutes.js
+GET /api/system/gemini-budget server\systemRoutes.js
+POST /api/voice/transcribe server\voiceRoutes.js
+POST /api/voice/command server\voiceRoutes.js
+POST /api/voice/synthesize server\voiceRoutes.js
+GET /api/whatsapp/status server\whatsappRoutes.js
+GET /api/auth/whatsapp/status server\whatsappRoutes.js
+POST /api/whatsapp/connect server\whatsappRoutes.js
+POST /api/whatsapp/pairing-code server\whatsappRoutes.js
+POST /api/auth/whatsapp/pairing-code server\whatsappRoutes.js
+POST /api/whatsapp/disconnect server\whatsappRoutes.js
+POST /api/auth/whatsapp/disconnect server\whatsappRoutes.js
+POST /api/whatsapp/resync server\whatsappRoutes.js
+POST /api/auth/whatsapp/resync server\whatsappRoutes.js
+GET /api/whatsapp/resync server\whatsappRoutes.js
+GET /api/whatsapp/groups/:chatId/summarize server\whatsappRoutes.js
+GET /api/auth/whatsapp/groups/:chatId/summarize server\whatsappRoutes.js
+GET /api/whatsapp/groups/:chatId/search server\whatsappRoutes.js
+GET /api/auth/whatsapp/groups/:chatId/search server\whatsappRoutes.js
+App src\App.tsx
+ArchiveTab src\components\ArchiveTab.tsx
+ConnectedPlatforms src\components\ConnectedPlatforms.tsx
+EditProfileModal src\components\EditProfileModal.tsx
+HelpTab src\components\HelpTab.tsx
+InboxFeed src\components\InboxFeed.tsx
+InboxMessageCard src\components\InboxMessageCard.tsx
+MatchedTab src\components\MatchedTab.tsx
+MessageDetailModal src\components\MessageDetailModal.tsx
+QuickAlertButton src\components\QuickAlertButton.tsx
+SettingsTab src\components\SettingsTab.tsx
+Sidebar src\components\Sidebar.tsx
+VoiceAgentChat src\components\VoiceAgentChat.tsx
+WatchlistPanel src\components\WatchlistPanel.tsx
+WatchlistTab src\components\WatchlistTab.tsx
+WhatsAppChatCard src\components\WhatsAppChatCard.tsx
+LoginScreen src\features\auth\LoginScreen.tsx
+DashboardLayout src\features\dashboard\DashboardLayout.tsx
+dist bytes 458884

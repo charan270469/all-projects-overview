@@ -1,0 +1,12 @@
+{
+  "route": "/api/system/groq-budget",
+  "node": "v26.14.0",
+  "platform": "win32",
+  "concurrency": 5,
+  "warmup": 30,
+  "requests": 1000,
+  "seconds": 0.4075554,
+  "rps": 2453.6541535212145,
+  "p50_ms": 1.9105999999999312,
+  "p95_ms": 3.223099999999988
+}
