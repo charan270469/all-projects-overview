@@ -116,6 +116,8 @@ Avoid claiming microservices, Kubernetes, Kafka, Redis or distributed locking as
 
 ## Audit details
 
+The supporting files are linked from the original audit commit. To run the commands, save the linked scripts in an audit-tools folder beside your DailyEz checkout.
+
 **Repository:** [charan270469/dailyez](https://github.com/charan270469/dailyez)  
 **Audited revision:** [`ef47ce4`](https://github.com/charan270469/dailyez/commit/ef47ce4627b934154c7f214a797e08c2742f22f3)  
 **Scope:** 145 tracked files and 5 commits.
@@ -280,7 +282,7 @@ The application has meaningful module boundaries, although individual integratio
 - Route handlers sometimes combine persistence, business decisions and response construction.
 - Durable messaging infrastructure, independent service deployment and distributed coordination are NOT FOUND.
 
-Source: [Measured complexity and module-size report](../complexity.json).
+Source: [Measured complexity and module-size report](https://github.com/charan270469/all-projects-overview/blob/b5c13451f69f4f1a02de3cb32c5d587358552e24/complexity.json).
 
 ---
 
@@ -621,7 +623,7 @@ Sources: `server/matchedEvents.js`, `src/components/MatchedTab.tsx:159-188`.
 
 There are 51 route registrations, including one duplicate registration for `POST /api/auth/whatsapp/connect`. Of the 50 unique HTTP method/path pairs, 45 begin with `/api/`.
 
-Sources: `server/index.js`, `server/*Routes.js`, [generated route inventory](../web-inventory.txt).
+Sources: `server/index.js`, `server/*Routes.js`, [generated route inventory](https://github.com/charan270469/all-projects-overview/blob/b5c13451f69f4f1a02de3cb32c5d587358552e24/web-inventory.txt).
 
 ### 5.2 Database design
 
@@ -715,7 +717,7 @@ I reran seven selected offline test files with Node.js coverage instrumentation.
 | Server-module branch coverage | **70.00%** |
 | Server-module function coverage | **53.57%** |
 
-[Download the actual coverage report](../coverage.txt).
+[Download the actual coverage report](https://github.com/charan270469/all-projects-overview/blob/b5c13451f69f4f1a02de3cb32c5d587358552e24/coverage.txt).
 
 #### Coverage by selected module
 
@@ -868,12 +870,12 @@ Adding additional Express replicas alone would not resolve a shared provider quo
 
 | Report | Download |
 |---|---|
-| All numeric occurrences in current revision | [numbers.csv](../numbers.csv) |
-| Numeric inventories across all five commits | [history-numbers.zip](../history-numbers.zip) |
-| API and component inventory | [web-inventory.txt](../web-inventory.txt) |
-| Module LOC and complexity analysis | [complexity.json](../complexity.json) |
-| Selected test coverage | [coverage.txt](../coverage.txt) |
-| Local HTTP benchmark | [http.json](../http.json) |
+| All numeric occurrences in current revision | [numbers.csv](https://github.com/charan270469/all-projects-overview/blob/b5c13451f69f4f1a02de3cb32c5d587358552e24/numbers.csv) |
+| Numeric inventories across all five commits | [history-numbers.zip](https://github.com/charan270469/all-projects-overview/blob/b5c13451f69f4f1a02de3cb32c5d587358552e24/history-numbers.zip) |
+| API and component inventory | [web-inventory.txt](https://github.com/charan270469/all-projects-overview/blob/b5c13451f69f4f1a02de3cb32c5d587358552e24/web-inventory.txt) |
+| Module LOC and complexity analysis | [complexity.json](https://github.com/charan270469/all-projects-overview/blob/b5c13451f69f4f1a02de3cb32c5d587358552e24/complexity.json) |
+| Selected test coverage | [coverage.txt](https://github.com/charan270469/all-projects-overview/blob/b5c13451f69f4f1a02de3cb32c5d587358552e24/coverage.txt) |
+| Local HTTP benchmark | [http.json](https://github.com/charan270469/all-projects-overview/blob/b5c13451f69f4f1a02de3cb32c5d587358552e24/http.json) |
 
 The numeric inventories include configuration constants, test data, dependency versions and numeric portions of identifiers. They should be interpreted according to their source context.
 
@@ -899,7 +901,7 @@ I measured `.js`, `.mjs`, `.ts`, `.tsx` and `.css` files under `src`, `server`, 
 | `lib/` | 1 | 1 | 1 |
 | **Total** | **96** | **17,742** | **16,212** |
 
-Source: [Static analysis report](../complexity.json).
+Source: [Static analysis report](https://github.com/charan270469/all-projects-overview/blob/b5c13451f69f4f1a02de3cb32c5d587358552e24/complexity.json).
 
 These are physical and nonblank line counts, including comments. They are not comment-excluded executable SLOC.
 
@@ -917,7 +919,7 @@ The measurement starts at one per function and adds decisions for conditionals, 
 | `describeWhatsAppStub` | `server/whatsapp/connection.js:372` | **40** |
 | `MessageDetailModal` | `src/components/MessageDetailModal.tsx:23` | **36** |
 
-[Download the complete top-30 complexity inventory](../complexity.json).
+[Download the complete top-30 complexity inventory](https://github.com/charan270469/all-projects-overview/blob/b5c13451f69f4f1a02de3cb32c5d587358552e24/complexity.json).
 
 These are measurements from the supplied custom analyzer. Other complexity tools can produce different scores depending on counting conventions.
 
@@ -950,7 +952,7 @@ Source: `server/systemRoutes.js:6-15`.
 | P50 latency | **1.91 ms** |
 | P95 latency | **3.22 ms** |
 
-[Download raw benchmark results](../http.json).
+[Download raw benchmark results](https://github.com/charan270469/all-projects-overview/blob/b5c13451f69f4f1a02de3cb32c5d587358552e24/http.json).
 
 The benchmark used an isolated loopback server and an in-memory endpoint. It excluded live Gmail, MongoDB, WhatsApp, external inference APIs and the full application middleware stack.
 
@@ -997,7 +999,7 @@ Sources: `package.json`, `package-lock.json`, `vite.config.ts`, production build
 
 I created a standalone software engineering audit script outside the repository.
 
-**[Download swe-audit.mjs](../swe-audit.mjs)**
+**[Download swe-audit.mjs](https://github.com/charan270469/all-projects-overview/blob/b5c13451f69f4f1a02de3cb32c5d587358552e24/swe-audit.mjs)**
 
 Its three measurement modes have been executed successfully against the isolated DailyEz checkout.
 
@@ -1006,7 +1008,7 @@ It uses the existing Express and TypeScript dependencies.
 From a DailyEz repository root in PowerShell:
 
 ```powershell
-$audit = "..\all-projects-overview\swe-audit.mjs"
+$audit = "..\audit-tools\swe-audit.mjs"
 ```
 
 ### 1. Requests per second and P95 latency
@@ -1032,7 +1034,7 @@ p95_ms
 
 Use the earlier standalone API benchmark:
 
-[Download web-audit.py](../web-audit.py).
+[Download web-audit.py](https://github.com/charan270469/all-projects-overview/blob/b5c13451f69f4f1a02de3cb32c5d587358552e24/web-audit.py).
 
 Start the configured application:
 
@@ -1043,7 +1045,7 @@ npm run dev:server
 In a separate terminal:
 
 ```powershell
-$web = "..\all-projects-overview\web-audit.py"
+$web = "..\audit-tools\web-audit.py"
 
 python $web 3001
 ```
@@ -1130,10 +1132,10 @@ $report.modules.PSObject.Properties |
 
 ### 6. Deterministic algorithm microbenchmark
 
-[Download serving-bench.mjs](../serving-bench.mjs).
+[Download serving-bench.mjs](https://github.com/charan270469/all-projects-overview/blob/b5c13451f69f4f1a02de3cb32c5d587358552e24/serving-bench.mjs).
 
 ```powershell
-$bench = "..\all-projects-overview\serving-bench.mjs"
+$bench = "..\audit-tools\serving-bench.mjs"
 
 node $bench rules 1000
 ```

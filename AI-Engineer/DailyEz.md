@@ -62,6 +62,8 @@ The evaluation also revealed a phone-verification email being misclassified as a
 
 ## Audit details
 
+The supporting files are linked from the original audit commit. To run the commands, save the linked scripts in an audit-tools folder beside your DailyEz checkout.
+
 **Repository:** [charan270469/dailyez](https://github.com/charan270469/dailyez)  
 **Audited revision:** [`ef47ce4`](https://github.com/charan270469/dailyez/commit/ef47ce4627b934154c7f214a797e08c2742f22f3)  
 **Scope:** 145 tracked files and 5 commits on `main`. No repository changes were made.
@@ -336,8 +338,8 @@ Google OAuth proves integration authorization. It does not establish application
 
 I extracted numeric occurrences into downloadable files, including configuration values, source literals, dependency versions, test fixtures, documentation and numeric portions of identifiers.
 
-- [Download current repository numeric inventory — CSV](../numbers.csv)
-- [Download numeric inventories for all five commit snapshots — ZIP](../history-numbers.zip)
+- [Download current repository numeric inventory — CSV](https://github.com/charan270469/all-projects-overview/blob/b5c13451f69f4f1a02de3cb32c5d587358552e24/numbers.csv)
+- [Download numeric inventories for all five commit snapshots — ZIP](https://github.com/charan270469/all-projects-overview/blob/b5c13451f69f4f1a02de3cb32c5d587358552e24/history-numbers.zip)
 
 Each entry includes its file path, line, column and numeric text. The inventory is a lexical extraction, so dates, version fragments and technical constants should not be interpreted as performance metrics.
 
@@ -385,7 +387,7 @@ These are implementation parameters and documented outcomes. They do not indepen
 
 I prepared a standalone measurement script outside the repository.
 
-**[Download measure.mjs](../measure.mjs)**
+**[Download measure.mjs](https://github.com/charan270469/all-projects-overview/blob/b5c13451f69f4f1a02de3cb32c5d587358552e24/measure.mjs)**
 
 The script measures classification latency, token consumption, estimated inference cost, retrieval hit rate and filter-related call savings. It leaves the repository source unchanged.
 
@@ -394,7 +396,7 @@ I syntax-checked the script. I did not execute live inference or access your pro
 From the repository root in PowerShell:
 
 ```powershell
-$bench = "..\all-projects-overview\measure.mjs"
+$bench = "..\audit-tools\measure.mjs"
 ```
 
 #### 1. Classification latency per request

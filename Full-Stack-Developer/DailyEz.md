@@ -112,6 +112,8 @@ Avoid adding Redux, Next.js, GraphQL, JWT, Docker, Kubernetes or Redis to this p
 
 ## Audit details
 
+The supporting files are linked from the original audit commit. To run the commands, save the linked scripts in an audit-tools folder beside your DailyEz checkout.
+
 **Repository:** [charan270469/dailyez](https://github.com/charan270469/dailyez)  
 **Audited revision:** [`ef47ce4`](https://github.com/charan270469/dailyez/commit/ef47ce4627b934154c7f214a797e08c2742f22f3)  
 **Scope:** 145 tracked files and 5 commits.
@@ -386,7 +388,7 @@ One duplicate registration exists for `POST /api/auth/whatsapp/connect` in `serv
 
 Of the 50 unique HTTP endpoints, **45 begin with `/api/`**. Some endpoints are compatibility aliases for the same underlying handler.
 
-[Download the complete verified endpoint and component inventory](../web-inventory.txt)
+[Download the complete verified endpoint and component inventory](https://github.com/charan270469/all-projects-overview/blob/b5c13451f69f4f1a02de3cb32c5d587358552e24/web-inventory.txt)
 
 ### 2.3 Representative REST APIs
 
@@ -809,9 +811,9 @@ These should be fixed before claiming a clean, type-safe production build.
 
 ### 8.1 Complete numeric inventory
 
-- [Download current repository numeric inventory — CSV](../numbers.csv)
-- [Download all five commit snapshots — ZIP](../history-numbers.zip)
-- [Download endpoint and component inventory](../web-inventory.txt)
+- [Download current repository numeric inventory — CSV](https://github.com/charan270469/all-projects-overview/blob/b5c13451f69f4f1a02de3cb32c5d587358552e24/numbers.csv)
+- [Download all five commit snapshots — ZIP](https://github.com/charan270469/all-projects-overview/blob/b5c13451f69f4f1a02de3cb32c5d587358552e24/history-numbers.zip)
+- [Download endpoint and component inventory](https://github.com/charan270469/all-projects-overview/blob/b5c13451f69f4f1a02de3cb32c5d587358552e24/web-inventory.txt)
 
 The numeric inventories include literals, configuration values, test data, versions and source locations.
 
@@ -910,7 +912,7 @@ The 89.58 kB gzip result is particularly useful as a measurable frontend deliver
 
 I created a standalone full-stack measurement script.
 
-**[Download web-audit.py](../web-audit.py)**
+**[Download web-audit.py](https://github.com/charan270469/all-projects-overview/blob/b5c13451f69f4f1a02de3cb32c5d587358552e24/web-audit.py)**
 
 It uses Python's standard library and can calculate:
 
@@ -928,7 +930,7 @@ I verified its inventory mode against DailyEz. Its API latency mode requires the
 From the repository root:
 
 ```powershell
-$audit = "..\all-projects-overview\web-audit.py"
+$audit = "..\audit-tools\web-audit.py"
 
 python $audit
 ```

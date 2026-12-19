@@ -105,6 +105,8 @@ Avoid adding TensorFlow, PyTorch, Scikit-learn, XGBoost, MLflow or SHAP to this 
 
 ## Audit details
 
+The supporting files are linked from the original audit commit. To run the commands, save the linked scripts in an audit-tools folder beside your DailyEz checkout.
+
 **Repository:** [charan270469/dailyez](https://github.com/charan270469/dailyez)  
 **Revision:** [`ef47ce4`](https://github.com/charan270469/dailyez/commit/ef47ce4627b934154c7f214a797e08c2742f22f3)  
 **Scope:** 145 tracked files and 5 commits on `main`.
@@ -490,8 +492,8 @@ RMSE and MAE have limited relevance to the current binary classification problem
 
 The numeric inventories generated during the previous audit remain applicable to this revision.
 
-- [Current repository numeric inventory — CSV](../numbers.csv)
-- [All five commit snapshots — ZIP](../history-numbers.zip)
+- [Current repository numeric inventory — CSV](https://github.com/charan270469/all-projects-overview/blob/b5c13451f69f4f1a02de3cb32c5d587358552e24/numbers.csv)
+- [All five commit snapshots — ZIP](https://github.com/charan270469/all-projects-overview/blob/b5c13451f69f4f1a02de3cb32c5d587358552e24/history-numbers.zip)
 
 These include implementation constants, versions, dates and test values in addition to performance-related numbers.
 
@@ -699,17 +701,17 @@ I created an additional standalone Python measurement script specifically for th
 
 ### Downloadable scripts
 
-- **[AI/ML metrics benchmark — Python](../aiml_metrics.py)**
-- [LLM inference and retrieval benchmark — Node.js](../measure.mjs)
+- **[AI/ML metrics benchmark — Python](https://github.com/charan270469/all-projects-overview/blob/b5c13451f69f4f1a02de3cb32c5d587358552e24/aiml_metrics.py)**
+- [LLM inference and retrieval benchmark — Node.js](https://github.com/charan270469/all-projects-overview/blob/b5c13451f69f4f1a02de3cb32c5d587358552e24/measure.mjs)
 
 The Python script uses only standard-library dependencies. I verified its scoring mode against the repository's synthetic evaluation fixture. Live inference and production data measurements remain unexecuted.
 
 The commands below are for PowerShell from a configured DailyEz checkout.
 
 ```powershell
-$metrics = "..\all-projects-overview\aiml_metrics.py"
+$metrics = "..\audit-tools\aiml_metrics.py"
 
-$bench = "..\all-projects-overview\measure.mjs"
+$bench = "..\audit-tools\measure.mjs"
 ```
 
 ### 8.1 Accuracy, precision, recall, per-class F1 and macro F1

@@ -104,6 +104,8 @@ Avoid listing MLflow, Docker, Kubernetes, Airflow, Feast, Prometheus, Scikit-lea
 
 ## Audit details
 
+The supporting files are linked from the original audit commit. To run the commands, save the linked scripts in an audit-tools folder beside your DailyEz checkout.
+
 **Repository:** [charan270469/dailyez](https://github.com/charan270469/dailyez)  
 **Audited revision:** [`ef47ce4`](https://github.com/charan270469/dailyez/commit/ef47ce4627b934154c7f214a797e08c2742f22f3)  
 **Scope:** 145 tracked files, 5 commits and 22 test files.
@@ -697,8 +699,8 @@ Full test-suite pass rate, test coverage percentage and production model correct
 
 The full numeric extraction from the audited repository is available here:
 
-- [All current repository numbers — CSV](../numbers.csv)
-- [All five commit snapshots — ZIP](../history-numbers.zip)
+- [All current repository numbers — CSV](https://github.com/charan270469/all-projects-overview/blob/b5c13451f69f4f1a02de3cb32c5d587358552e24/numbers.csv)
+- [All five commit snapshots — ZIP](https://github.com/charan270469/all-projects-overview/blob/b5c13451f69f4f1a02de3cb32c5d587358552e24/history-numbers.zip)
 
 The inventory includes file paths, line numbers, columns and numeric literals. It also contains dependency versions, dates, configuration constants and test values.
 
@@ -780,14 +782,14 @@ I prepared three standalone measurement utilities outside the repository.
 
 | Download | Measures |
 |---|---|
-| **[ML serving benchmark — Node.js](../serving-bench.mjs)** | P50, P95, throughput, process memory and first-call latency |
-| [ML evaluation benchmark — Python](../aiml_metrics.py) | Classification metrics, HTTP inference latency, speech throughput and model size |
-| [LLM benchmark — Node.js](../measure.mjs) | Model calls, token usage, classification latency, cost estimates and retrieval Hit@1 |
+| **[ML serving benchmark — Node.js](https://github.com/charan270469/all-projects-overview/blob/b5c13451f69f4f1a02de3cb32c5d587358552e24/serving-bench.mjs)** | P50, P95, throughput, process memory and first-call latency |
+| [ML evaluation benchmark — Python](https://github.com/charan270469/all-projects-overview/blob/b5c13451f69f4f1a02de3cb32c5d587358552e24/aiml_metrics.py) | Classification metrics, HTTP inference latency, speech throughput and model size |
+| [LLM benchmark — Node.js](https://github.com/charan270469/all-projects-overview/blob/b5c13451f69f4f1a02de3cb32c5d587358552e24/measure.mjs) | Model calls, token usage, classification latency, cost estimates and retrieval Hit@1 |
 
 Run these commands from the root of your configured DailyEz checkout.
 
 ```powershell
-$folder = "..\all-projects-overview"
+$folder = "..\audit-tools"
 
 $serve = Join-Path $folder "serving-bench.mjs"
 $metrics = Join-Path $folder "aiml_metrics.py"
